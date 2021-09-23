@@ -8,7 +8,7 @@ Não te preocupes, é fácil!
 Abaixo encontras os recursos que precisas para contribuir:
 
 - [Configuração do ambiente de desenvolvimento (Git + Node.JS + Yarn + editor de texto)](./Development-Environment)
-- Clonar o repositório git
+- [Clonar o repositório git](./Git-Clone)
 - Correr o site localmente
 - Efetuar alterações
 - Publicar as alterações no site (pull request)
