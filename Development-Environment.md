@@ -80,3 +80,7 @@ Finalmente, instalar o VSCodium **ou** o VSCode:
 sudo pacman -S code                   # open source version of vscode
 paru -S visual-studio-code-bin        # proprietary binary by microsoft
 ```
+
+## MacOS
+
+Não existe um tutorial de momento, entra em contacto com a staff para contribuires!
