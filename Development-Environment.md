@@ -78,9 +78,38 @@ Finalmente, instalar o VSCodium **ou** o VSCode:
 
 ```bash
 sudo pacman -S code                   # open source version of vscode
-paru -S visual-studio-code-bin        # proprietary binary by microsoft
+paru -S visual-studio-code-bin        # proprietary binary by microsoft (from AUR)
 ```
 
 ## MacOS
 
-Não existe um tutorial de momento, entra em contacto com a staff para contribuires!
+Instalar Xcode (na App Store) ou instalar as command line tools do Xcode (mais leve e recomendado): 
+
+```bash
+xcode-select --install
+```
+
+Instalar o package manager Homebrew:
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Instalar `node`:
+
+```bash
+brew install node
+```
+
+Em seguida, instalar o `yarn`:
+
+```bash
+npm i -g yarn
+```
+
+Por último, instalar o VSCodium **ou** o VSCode:
+
+```bash
+brew install visual-studio-code  # proprietary binary by microsoft
+brew install vscodium            # open source version of vscode
+```
