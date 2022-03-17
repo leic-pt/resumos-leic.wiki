@@ -52,7 +52,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 De seguida, instalar a última versão do NodeJS:
 
 ```bash
-nvm install --latest
+nvm install --lts
 ```
 
 Finalmente, instalar o `yarn`:
